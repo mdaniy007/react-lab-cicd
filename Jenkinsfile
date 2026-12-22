@@ -10,12 +10,6 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
-            steps {
-                git branch: 'main', url: 'https://github.com/mdani007/react-lab-cicd.git'
-            }
-        }
-
         stage('Test') {
             steps {
                 sh 'npm ci'
