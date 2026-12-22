@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Test') {
             steps {
-                sh 'npm ci'
+                sh 'npm install'
                 sh 'npm run test:ci'
             }
             post {
